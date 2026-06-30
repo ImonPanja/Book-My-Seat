@@ -82,7 +82,6 @@ def init_db():
     conn.commit()
     conn.close()
 
-
 init_db()
 
 #Login Page
@@ -303,7 +302,6 @@ def open_seat():
 
         messagebox.showinfo("Success", "Seat Saved")
 
-    
     Label(win, text="Seat Booking", font=("Arial", 18, "bold"),bg="black",fg="white").pack(pady=20)
 
     Label(win, text="Seat Number",bg="black", fg="white").pack()
@@ -436,7 +434,6 @@ def open_ticket_booking():
         fg="white"
     ).pack(pady=10)
 
-    
     nav_frame = Frame(win, bg="black")
     nav_frame.pack()
 
@@ -468,13 +465,11 @@ def open_ticket_booking():
         command=next_month
     ).pack(side=LEFT, padx=5)
 
-    
     cal_frame = Frame(win, bg="black")
     cal_frame.pack(pady=10)
 
     draw_calendar()
 
-    
     Label(
         win,
         text="Selected Date",
@@ -493,7 +488,6 @@ def open_ticket_booking():
         font=("Arial", 12)
     ).pack(pady=5)
 
-   
     Label(
         win,
         text="Status",
@@ -509,7 +503,6 @@ def open_ticket_booking():
     combo_status.current(0)
     combo_status.pack()
 
- 
     Label(
         win,
         text="Amount",
@@ -520,7 +513,6 @@ def open_ticket_booking():
     entry_amount = Entry(win, bg="white", fg="black", insertbackground="white")
     entry_amount.pack()
 
-   
     Button(
         win,
         text="Submit",
@@ -625,7 +617,6 @@ def open_cancellation():
 
     Button(win, text="Submit" ,bg="green",fg="white", command=submit).pack(pady=20)
 
-
 def show_main_menu():
     btn_theatre.pack(pady=5)
     btn_movie.pack(pady=5)
@@ -645,14 +636,10 @@ root.geometry("1920x1080")
 
 try:
     image = Image.open(r"C://Users/ASUS/Desktop/Movie_Management_System/loginpagebg.jpeg")
-    
     image = image.resize((1920, 1080), Image.LANCZOS)
-
     bg_image = ImageTk.PhotoImage(image, master=root)
-
     bg_label = Label(root)
     bg_label.place(x=0, y=0, relwidth=1, relheight=1)
-
     bg_label.configure(image=bg_image)
     bg_label.image = bg_image
 
@@ -667,24 +654,16 @@ bg="black",
 fg="white"
 ).pack(pady=20)
 
-
 btn_login = Button(root, text="Login", width=30, command=open_login)
 btn_login.pack(pady=5)
 
 btn_theatre = Button(root, text="Theatre Details", width=30, command=open_theatre)
-
 btn_movie = Button(root, text="Movie Details", width=30, command=open_movie)
-
 btn_seat = Button(root, text="Seat Booking", width=30, command=open_seat)
-
 btn_ticket = Button(root, text="Ticket Booking", width=30, command=open_ticket_booking)
-
 btn_payment = Button(root, text="Payment", width=30, command=open_payment)
-
 btn_cancel = Button(root, text="Movie Cancellation", width=30, command=open_cancellation)
-
 btn_exit = Button(root, text="Exit", width=30, command=root.destroy)
-
 
 user_label = Label(
     root,
